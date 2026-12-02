@@ -1,10 +1,6 @@
 # Evrything Poetry & Standing
-
-A collection of poems, shared here for people to read.
-
-## Reading
-
-The poems are plain text files in this repository. Open any of them on GitHub to read.
+plain text
+      no more
 
 ## License
 
